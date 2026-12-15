@@ -5,7 +5,7 @@
 **B.Tech CSE '27 | Full-Stack & Frontend Developer**  
 Building fast web applications with **JavaScript, TypeScript, Node.js, PostgreSQL, Tailwind CSS**, and **AI-powered products**.
 
-📍 Mathura, India &nbsp;|&nbsp; 📧 rishikantorg99@gmail.com &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/rishikant-chaturvedi)
+📍 Mathura, India &nbsp;|&nbsp; 📧 rishikantorg99@gmail.com &nbsp;|&nbsp; [Live Portfolio](https://rishikant-portfolio.onrender.com) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/rishikant-chaturvedi)
 
 </div>
 
@@ -37,7 +37,7 @@ Building fast web applications with **JavaScript, TypeScript, Node.js, PostgreSQ
 | **AI Fitness Coach** | Conversational AI coach generating personalized workout & diet plans with Clerk auth (`Node.js`, `Convex DB`, `Clerk`, `Shadcn UI`, `GPT-4o mini`) | [Live Demo](https://ai-fitness-coach-awbg.onrender.com) · [Code](https://github.com/rishikant-dev/ai-fitness-coach) |
 | **Online Cab Booking Platform** *(Thiranex)* | Responsive ride booking, cab selection, status tracking, Node.js APIs, PostgreSQL, and admin dashboard (`HTML5`, `CSS3`, `JS`, `Node.js`, `PostgreSQL`) | [Live Demo](https://online-cab-booking-ibid.onrender.com) · [Code](https://github.com/rishikant-dev/online-cab-booking) |
 | **College Lost & Found Portal** *(LearnSquare)* | Campus lost & found reporting, search filtering, admin moderation, and per-user item tracking (`Java 17`, `HttpServer`) | [Live Demo](https://college-lost-and-found-java.onrender.com) · [Code](https://github.com/rishikant-dev/college-lost-and-found-java) |
-| **Developer Portfolio** | Responsive personal portfolio showcasing all full-stack, AI, and Java projects (`React`, `Vite`, `Tailwind CSS`) | [Code](https://github.com/rishikant-dev/rishikant-portfolio) |
+| **Developer Portfolio** | Responsive personal portfolio showcasing all full-stack, AI, and Java projects (`React`, `Vite`, `Tailwind CSS`) | [Live Site](https://rishikant-portfolio.onrender.com) · [Code](https://github.com/rishikant-dev/rishikant-portfolio) |
 
 ---
 
