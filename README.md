@@ -33,7 +33,7 @@ Building fast web applications with **JavaScript, TypeScript, Node.js, PostgreSQ
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| **LearnAI – AI Learning & Tutor Platform** | AI course/quiz/flashcard generator, source-grounded tutoring via strict system prompts, proctored exams with fullscreen & tab-switch auto-submit | `Tailwind` `Vite` `Node.js` `Express` `SQLite` `GPT-4o mini` |
+| [**LearnAI – AI Learning & Tutor Platform**](https://github.com/rishikant-dev/learnai-tutor-platform) | AI course/quiz/flashcard generator, source-grounded tutoring via strict system prompts, proctored exams with fullscreen & tab-switch auto-submit | `Tailwind` `Vite` `Node.js` `Express` `SQLite` `GPT-4o mini` |
 | **AI Fitness Coach** | Conversational AI coach generating personalized workout & diet plans with Clerk authentication | `Node.js` `Convex DB` `Clerk` `Shadcn UI` `GPT-4o mini` |
 | **Online Cab Booking Platform** *(Thiranex)* | Responsive ride booking, cab selection, status tracking, Node.js APIs, PostgreSQL persistence, and admin dashboard | `HTML5` `CSS3` `JavaScript` `Node.js` `PostgreSQL` |
 | **College Lost & Found Portal** *(LearnSquare)* | Campus lost & found reporting, search filtering, admin moderation, and per-user item tracking | `Java` `Search` `Admin Controls` |
