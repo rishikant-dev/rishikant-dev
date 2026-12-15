@@ -36,7 +36,8 @@ Building fast web applications with **JavaScript, TypeScript, Node.js, PostgreSQ
 | [**LearnAI – AI Learning & Tutor Platform**](https://github.com/rishikant-dev/learnai-tutor-platform) | AI course/quiz/flashcard generator, source-grounded tutoring via strict system prompts, proctored exams with fullscreen & tab-switch auto-submit | `Tailwind` `Vite` `Node.js` `Express` `SQLite` `GPT-4o mini` |
 | [**AI Fitness Coach**](https://github.com/rishikant-dev/ai-fitness-coach) | Conversational AI coach generating personalized workout & diet plans with Clerk authentication | `Node.js` `Convex DB` `Clerk` `Shadcn UI` `GPT-4o mini` |
 | [**Online Cab Booking Platform**](https://github.com/rishikant-dev/online-cab-booking) *(Thiranex)* | Responsive ride booking, cab selection, status tracking, Node.js APIs, PostgreSQL persistence, and admin dashboard | `HTML5` `CSS3` `JavaScript` `Node.js` `PostgreSQL` |
-| **College Lost & Found Portal** *(LearnSquare)* | Campus lost & found reporting, search filtering, admin moderation, and per-user item tracking | `Java` `Search` `Admin Controls` |
+| [**College Lost & Found Portal**](https://github.com/rishikant-dev/college-lost-and-found-java) *(LearnSquare)* | Campus lost & found reporting, search filtering, admin moderation, and per-user item tracking | `Java` `Search` `Admin Controls` |
+| [**Developer Portfolio**](https://github.com/rishikant-dev/rishikant-portfolio) | Responsive personal portfolio showcasing all full-stack, AI, and Java projects | `React` `Vite` `Tailwind CSS` |
 
 ---
 
